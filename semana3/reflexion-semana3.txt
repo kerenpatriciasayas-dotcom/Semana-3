@@ -1,0 +1,9 @@
+Diría yo que es importante tener un registro de cambios en los proyectos de software por que nos 
+permite tener todo organizado y con control, ya que la herramienta git nos ayuda a guardar y 
+asegurar todo el historial de versiones del proyecto dándonos así más seguridad al trabajar.
+Esta función también nos ayuda si nos equivocamos ya que podemos volver a una versión anterior y 
+arreglar el error, nos permite trabajar en equipo, otra cosa que me párese interesante y que es 
+importante es que cada persona puede hacer cambios sin afectar el trabajo de las demás personas, 
+además, git nos ayuda mostrándonos quien hizo cada modificación, esto nos da una responsabilidad 
+y organización perfecta en nuestro proyecto, en conclusión es importante esta función de git por 
+que nos ayuda a que el desarrollo de software sea más seguro y eficiente.

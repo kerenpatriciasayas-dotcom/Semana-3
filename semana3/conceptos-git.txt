@@ -1,0 +1,12 @@
+-Repositorio:
+un repositorio es un tipo espacio si asi se puede llamar, para asegurar o guardar todos los
+archivos de nuestro proyecto, en este se puede almacenar el historial de cambios que que se a 
+venido realizando con el tiempo 
+
+-Commit:
+commit es el que registra los cambios que se hacen en el proyecto, nos sirve para guardzr una 
+version de cualquier trabajo realizado en un momento especifico 
+
+-Push:
+push nos sirve para enviar cambios del repositorio local a uno remoto, este se usa para subir 
+trabajos a la plataformade github y tambien permite compartir el proyecto con otras personas 
